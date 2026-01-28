@@ -1,12 +1,5 @@
 # Fuzzy Logic-Based Car Acceleration Controller
 
-**University:** [Islamic Azad University of Rudehen]  
-**Course:** [Soft Computing]  
-**Project Type:** University Assignment  
-**Author:** [Sina Majd]  
-
----
-
 ## Project Overview
 
 This project implements a **fuzzy logic system** to determine the acceleration of a car based on its **current speed** and **distance to the car in front**. The system uses **Mamdani fuzzy inference** with both **MIN (clipping)** and **PROD (scaling)** implication methods, and calculates the final crisp acceleration using the **centroid defuzzification** method.  
